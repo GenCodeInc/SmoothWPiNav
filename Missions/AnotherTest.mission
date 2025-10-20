@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<mission>
+	<version value="2.3-pre8"/>
+	<mwp cx="-82.3443144" cy="28.1356583" home-x="0" home-y="0" zoom="17.913319916661724"/>
+	<missionitem no="1" action="WAYPOINT" lat="28.1348731" lon="-82.3447772" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="0"/>
+	<missionitem no="2" action="WAYPOINT" lat="28.1354367" lon="-82.3454759" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="0"/>
+	<missionitem no="3" action="WAYPOINT" lat="28.1359571" lon="-82.3463995" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="0"/>
+	<missionitem no="4" action="WAYPOINT" lat="28.1365901" lon="-82.3457577" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="0"/>
+	<missionitem no="5" action="WAYPOINT" lat="28.1364962" lon="-82.3451159" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="0"/>
+	<missionitem no="6" action="WAYPOINT" lat="28.1360207" lon="-82.3450248" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="0"/>
+	<missionitem no="7" action="WAYPOINT" lat="28.1373435" lon="-82.342993" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="0"/>
+	<missionitem no="8" action="WAYPOINT" lat="28.1348653" lon="-82.3447665" alt="50" parameter1="0" parameter2="0" parameter3="0" flag="165"/>
+</mission>
