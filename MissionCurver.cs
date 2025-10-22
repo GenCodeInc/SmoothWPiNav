@@ -121,10 +121,17 @@ namespace SmoothWPiNav
                 var curr = src.Items[i];
                 var next = src.Items[i + 1];
 
+                //bool isCornerTriple =
+                //    prev.Action == ActionType.WAYPOINT &&
+                //    curr.Action == ActionType.WAYPOINT &&
+                //    next.Action == ActionType.WAYPOINT;
+                // Include Land so it will be included as the next wp for a corner
                 bool isCornerTriple =
                     prev.Action == ActionType.WAYPOINT &&
                     curr.Action == ActionType.WAYPOINT &&
-                    next.Action == ActionType.WAYPOINT;
+                    (next.Action == ActionType.WAYPOINT || 
+                    next.Action == ActionType.LAND ||
+                    next.Action == ActionType.PH_TIME);
 
                 if (!isCornerTriple) { result.Items.Add(curr.Clone()); continue; }
 

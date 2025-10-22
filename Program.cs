@@ -49,11 +49,11 @@ namespace SmoothWPiNav
                     var mission = MissionParser.LoadFromXml(srcPath);
 
                     // Normalize units
-                    UnitNormalizer.NormalizeInPlace(mission, new UnitNormalizationOptions
-                    {
-                        Mode = unitMode,
-                        Verbose = debug
-                    });
+                    //UnitNormalizer.NormalizeInPlace(mission, new UnitNormalizationOptions
+                    //{
+                    //    Mode = unitMode,
+                    //    Verbose = debug
+                    //});
 
                     // Curve generation (THIS actually inserts T1/arc/T2 waypoints)
                     var options = new MissionCurverOptions

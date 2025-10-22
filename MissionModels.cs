@@ -13,7 +13,7 @@ namespace SmoothWPiNav // <---GPT CHANGE
         SET_HEAD,
         RTH,
         LAND,
-        POSHOLD_TIME,
+        PH_TIME,
         JUMP,
         UNKNOWN
     }
