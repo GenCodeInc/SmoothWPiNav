@@ -74,5 +74,3 @@ Missions/
 iNav doesn’t support true onboard spline paths — it flies straight legs between points.
 SmoothWPiNav simulates spline motion by inserting micro-waypoints between sharp turns.
 The tighter your turn or faster your flight, the denser the point spacing required for a visually fluid arc.
-
-Would you like me to add a small example mission snippet (3 WPs → smoothed 15 WPs) at the bottom to visually show what it does?
